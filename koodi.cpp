@@ -26,6 +26,14 @@ int y;
 Terveydentila tila;
 };
 
+// tehdään satunnaislukugeneraatttori
+
+Random_device randomluku;
+mt19937 generaattori(randomluku());
+
+
+  
+  
 cout << "Simulaattori päällä." << endl;
 
 
