@@ -30,20 +30,38 @@ cout << "Simulaattori päällä." << endl;
   
 // tehdään satunnaislukugeneraatttori
 
-Random_device randomluku;
+random_device randomluku;
 mt19937 generaattori(randomluku());
-
-uniform_int_distribution<int> sijainti(0,N)
+// määritellään ukkelien sijainnille vaihteluväli
+uniform_int_distribution<int> sijainti(0,N-1);
   
 vector<Ukkeli> ukkelilista;
-for (int i=0, i<M, i++)
+// tehdään ukkelit
+for (int i=0; i<M; i++) {
+  // tehdään uus ukkeli
+  Ukkeli uusiUkkeli; 
   // Ukkelille satunnainen sijainti
   uusiUkkeli.x = sijainti(generaattori);
   uusiUkkeli.y = sijainti(generaattori);
   // kaikki aluks terveitä 
   uusiUkkeli.tila = Terve;
+  // uus ukkeli listalle
+  ukkelilista.push_back(uusiUkkeli);
+}
 
+// ukkelien liike
+uniform_int_distribution<int> liikkeensuunta (0,4);
 
+switch (liike)
+  case 0 
+
+  case 1
+
+  case 2
+
+  case 3 
+
+  case 4
 
 
   
