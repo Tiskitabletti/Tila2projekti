@@ -25,16 +25,20 @@ int x;
 int y;
 Terveydentila tila;
 };
-
+  
+cout << "Simulaattori päällä." << endl;
+  
 // tehdään satunnaislukugeneraatttori
 
 Random_device randomluku;
 mt19937 generaattori(randomluku());
 
+uniform_int_distribution<int> sijainti(0,N)
+  
 
   
   
-cout << "Simulaattori päällä." << endl;
+
 
 
   
