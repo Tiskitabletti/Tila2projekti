@@ -35,7 +35,11 @@ mt19937 generaattori(randomluku());
 
 uniform_int_distribution<int> sijainti(0,N)
   
+vector<Ukkeli> ukkelilista;
 
+
+uusiUkkeli.x = sijainti(generaattori);
+uusiUkkeli.y = sijainti(generaattori);
   
   
 
