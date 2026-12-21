@@ -51,19 +51,34 @@ for (int i=0; i<M; i++) {
 
 // ukkelien liike
 uniform_int_distribution<int> liikkeensuunta (0,4);
-
+  
+// suoritetaan liike swithcillä
 switch (liike)
-  case 0 
-
+  //paikallaan
+  case 0
+    break;
+  
+  // ylös
   case 1
-
+    ukkeli.y =(ukkeli.y+1+N) %N;
+    break;
+  
+  // alas
   case 2
-
+    ukkeli.y = (ukkeli.y-1) %N;
+    break;
+  
+  // oikeelle
   case 3 
-
+    ukkeli.x=(ukkeli.x+1) %N;
+    break;
+  
+  // vasemmalle
   case 4
+    ukkeli.x=(ukkeli.x-1+N) %N;
 
-
+  // %N tekee sen että ukkeli ilmestyy toiselle puolelle jos se ylittää reunan jostakin kohtaa
+}
   
   return 0;
 }
